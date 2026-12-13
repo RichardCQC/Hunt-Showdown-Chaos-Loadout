@@ -195,10 +195,10 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Lancaster", 100, "img/lancaster.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
-			new Gun(2, true, "Dual Lancaster", 200, "img/lancaster_dual.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
-			new Gun(1, false, "Lancaster Cleaver", 110, "img/lancaster_cle.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
-			new Gun(2, true, "Dual Lancaster Cleaver", 220, "img/lancaster_cle_dual.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)])
+			new Gun(1, false, "Lancaster", 100, "img/lancaster.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(2, true, "Dual Lancaster", 200, "img/lancaster_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(1, false, "Lancaster Cleaver", 110, "img/lancaster_cle.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(2, true, "Dual Lancaster Cleaver", 220, "img/lancaster_cle_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
