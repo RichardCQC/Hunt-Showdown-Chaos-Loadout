@@ -51,6 +51,11 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 3, new Array(
+			new Gun(3, false, "1890 Cavalry", 56, "img/cavalry.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(3, false, "1890 Cavalry", 56, "img/cavalry.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-f.png", 60)])
+		)
+	),
+	new GunFamily(1, 3, new Array(
 			new Gun(5, false, "Auto-5", 600, "img/auto5.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
 			new Gun(3, false, "Auto-4 Shorty", 300, "img/auto4.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)])
 		)
@@ -61,15 +66,15 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 3, new Array(
-			new Gun(3, false, "Berthier 1892", 330, "img/berthier.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 75)]),
-			new Gun(3, false, "Berthier 1892 Riposte", 340, "img/berthier_rip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 75)]),
-			new Gun(3, false, "Berthier 1892 Deadeye", 347, "img/berthier_dead.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 75)]),
-			new Gun(3, false, "Berthier 1892 Marksman", 363, "img/berthier_mark.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 75)])
+			new Gun(3, false, "Berthier 1892", 380, "img/berthier.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 75)]),
+			new Gun(3, false, "Berthier 1892 Riposte", 390, "img/berthier_rip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(3, false, "Berthier 1892 Deadeye", 397, "img/berthier_dead.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(3, false, "Berthier 1892 Marksman", 423, "img/berthier_mark.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png",35), new AmmoType("img/ammo/l-s.png", 0)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(3, false, "Bomb Lance", 199, "img/bomblance.jpg", true, [new AmmoType("img/ammo/bomb.png", 0), new AmmoType("img/ammo/bomb-d.png", 10), new AmmoType("img/ammo/bomb-sl.png", 5), new AmmoType("img/ammo/bomb-wax.png", 50)]),
-			new Gun(2, false, "Bomb Launcher", 110, "img/bomb_launch.jpg", true, [new AmmoType("img/ammo/bomb.png", 0), new AmmoType("img/ammo/bomb-d.png", 10), new AmmoType("img/ammo/bomb-sl.png", 5), new AmmoType("img/ammo/bomb-wax.png", 50)]) 
+			new Gun(3, false, "Bomb Lance", 199, "img/bomblance.jpg", true, [new AmmoType("img/ammo/bomb.png", 0), new AmmoType("img/ammo/bomb-d.png", 10), new AmmoType("img/ammo/bomb-h.png", 5), new AmmoType("img/ammo/bomb-sl.png", 5), new AmmoType("img/ammo/bomb-wax.png", 0)]),
+			new Gun(2, false, "Bomb Launcher", 110, "img/bomb_launch.jpg", true, [new AmmoType("img/ammo/bomb.png", 0), new AmmoType("img/ammo/bomb-d.png", 10), new AmmoType("img/ammo/bomb-h.png", 5), new AmmoType("img/ammo/bomb-sl.png", 5), new AmmoType("img/ammo/bomb-wax.png", 0)]) 
 		)
 	),
 	new GunFamily(1, 1, new Array(
@@ -83,8 +88,9 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 3, new Array(
-			new Gun(3, false, "1890 Cavalry", 56, "img/cavalry.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(3, false, "1890 Cavalry", 56, "img/cavalry.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-f.png", 60)])
+			new Gun(3, false, "Burgess", 300, "img/burg.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(3, false, "Burgess Bayonet", 320, "img/burg_bay.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(3, false, "Burgess Trauma", 340, "img/burg_tra.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
@@ -93,12 +99,17 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(4, false, "Centennial", 157, "img/centennial.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, false, "Centennial Shorty", 103, "img/centennial_sho.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(4, false, "Centennial Sniper", 181, "img/centennial_snip.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, false, "Centennial Shorty Silencer", 118, "img/centennial_sho_sil.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(4, false, "Centennial Trauma", 267, "img/centennial_trau.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, false, "Centennial Pointman", 114, "img/centennial_point.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
+			new Gun(4, false, "Centennial", 157, "img/centennial.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, false, "Centennial Shorty", 103, "img/centennial_sho.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(4, false, "Centennial Sniper", 181, "img/centennial_snip.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, false, "Centennial Shorty Silencer", 118, "img/centennial_sho_sil.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(4, false, "Centennial Trauma", 167, "img/centennial_trau.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, false, "Centennial Pointman", 114, "img/centennial_point.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)])
+		)
+	),
+	new GunFamily(1, 2, new Array(
+			new Gun(2, false, "Chu Ko Nu", 75, "img/chukonu.jpg", false, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/ckn-e.png", 0), new AmmoType("img/ammo/ckn-i.png", 25)]),
+			new Gun(2, false, "Chu Ko Nu", 75, "img/chukonu.jpg", false, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/ckn-e.png", 0), new AmmoType("img/ammo/ckn-i.png", 25)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
@@ -107,32 +118,36 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Conversion", 55, "img/conversion.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(2, true, "Dual Conversion", 110, "img/conversion_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(1, false, "Conversion Chain", 84, "img/conversion_chain.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(2, true, "Dual Conversion Chain", 168, "img/conversion_chain_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(1, false, "Conversion", 55, "img/conversion.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(2, true, "Dual Conversion", 110, "img/conversion_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(1, false, "Conversion Chain", 84, "img/conversion_chain.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(2, true, "Dual Conversion Chain", 168, "img/conversion_chain_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+		)
+	),
+	new GunFamily(1, 4, new Array(
+			new Gun(4, false, "Crossbow", 50, "img/crossbow.jpg", true, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/b-e.png", 0), new AmmoType("img/ammo/b-s.png", 40), new AmmoType("img/ammo/b-sb.png", 40)]),
+			new Gun(4, false, "Crossbow Deadeye", 53, "img/crossbow_dead.jpg", true, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/b-e.png", 0), new AmmoType("img/ammo/b-s.png", 40), new AmmoType("img/ammo/b-sb.png", 40)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(4, false, "Crossbow", 50, "img/crossbow.jpg", true, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/b-e.png", 35), new AmmoType("img/ammo/b-s.png", 40), new AmmoType("img/ammo/b-sb.png", 40)]),
-			new Gun(4, false, "Crossbow Deadeye", 53, "img/crossbow_dead.jpg", true, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/b-e.png", 35), new AmmoType("img/ammo/b-s.png", 40), new AmmoType("img/ammo/b-sb.png", 40)]),
-			new Gun(2, false, "Chu Ko Nu", 75, "img/chukonu.jpg", false, [new AmmoType("img/ammo/b.png", 0), new AmmoType("img/ammo/ckn-e.png", 50), new AmmoType("img/ammo/ckn-i.png", 25)])
+			new Gun(2, false, "Dolch 96", 690, "img/dolch.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(4, true, "Dual Dolch 96", 1380, "img/dolch_dual.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(2, false, "Dolch 96 Claw", 700, "img/dolch_claw.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(4, true, "Dual Dolch 96 Claw", 1400, "img/dolch_claw_dual.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(2, false, "Dolch 96 Deadeye", 725, "img/dolch_dead.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(4, true, "Dual Dolch 96 Deadeye", 1450, "img/dolch_dead.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)]),
+			new Gun(3, false, "Dolch 96 Precision", 730, "img/dolch_prec.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 0)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(2, false, "Dolch 96", 690, "img/dolch.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(4, true, "Dual Dolch 96", 1380, "img/dolch_dual.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(2, false, "Dolch 96 Claw", 700, "img/dolch_claw.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(4, true, "Dual Dolch 96 Claw", 1400, "img/dolch_claw_dual.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(2, false, "Dolch 96 Deadeye", 725, "img/dolch_dead.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(4, true, "Dual Dolch 96 Deadeye", 1450, "img/dolch_dead.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)]),
-			new Gun(3, false, "Dolch 96 Precision", 730, "img/dolch_prec.jpg", false, [new AmmoType("img/ammo/dolch.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50)])
+		new Gun(4, false, "Drilling", 510, "img/drilling.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 5)], new AmmoType("img/ammo/s-sl.png", 40)),
+		new Gun(2, false, "Drilling Shorty", 330, "img/drilling_sho.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 5)], new AmmoType("img/ammo/s-sl.png", 40)),
+		new Gun(2, false, "Drilling Hatchet", 340, "img/drilling_hatc.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 5)], new AmmoType("img/ammo/s-sl.png", 40))
 		)
 	),
-	new GunFamily(1, 2, new Array(
-		new Gun(4, false, "Drilling", 510, "img/drilling.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 0)], new AmmoType("img/ammo/s-sl.png", 0)),
-		new Gun(2, false, "Drilling Shorty", 330, "img/drilling_sho.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 0)], new AmmoType("img/ammo/s-sl.png", 0)),
-		new Gun(2, false, "Drilling Hatchet", 340, "img/drilling_hatc.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-f.png", 20), new AmmoType("img/ammo/s-p.png", 0)], new AmmoType("img/ammo/s-sl.png", 0))
+		new GunFamily(1, 2, new Array(
+			new Gun(2, false, "Flame Rifle", 0, "img/flamerifle.jpg", false, [new AmmoType("img/ammo/f.png",0)]),
+			new Gun(2, false, "Flame Rifle", 0, "img/flamerifle.jpg", false, [new AmmoType("img/ammo/f.png",0)])
 		)
 	),
 	new GunFamily(1, 3, new Array(
@@ -147,13 +162,18 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1,2,new Array(
-			new Gun(2, false, "Haymaker", 279, "img/haymaker.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-p.png", 60), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(2, false, "Haymaker", 279, "img/haymaker.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-p.png", 60), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)])
+			new Gun(2, false, "Haymaker", 279, "img/haymaker.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-p.png", 60), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(2, false, "Haymaker", 279, "img/haymaker.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-p.png", 60), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)])
 		)	
 	),
+	new GunFamily(1, 4, new Array(
+			new Gun(4, false, "Homestead 78", 0, "img/homestead.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(4, false, "Homestead 78", 0, "img/homestead.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
+		)
+	),
 	new GunFamily(1, 3, new Array(
-			new Gun(3, false, "Hunting Bow", 57, "img/bow.jpg", true, [new AmmoType("img/ammo/b.png",0), new AmmoType("img/ammo/a-p.png",25), new AmmoType("img/ammo/a-f.png", 70), new AmmoType("img/ammo/a-c.png", 30)]),
-			new Gun(3, false, "Hunting Bow", 57, "img/bow.jpg", true, [new AmmoType("img/ammo/b.png",0), new AmmoType("img/ammo/a-p.png",25), new AmmoType("img/ammo/a-f.png", 70), new AmmoType("img/ammo/a-c.png", 30)])
+			new Gun(3, false, "Hunting Bow", 57, "img/bow.jpg", true, [new AmmoType("img/ammo/b.png",0), new AmmoType("img/ammo/a-p.png",25), new AmmoType("img/ammo/a-f.png", 0), new AmmoType("img/ammo/a-c.png", 30)]),
+			new Gun(3, false, "Hunting Bow", 57, "img/bow.jpg", true, [new AmmoType("img/ammo/b.png",0), new AmmoType("img/ammo/a-p.png",25), new AmmoType("img/ammo/a-f.png", 0), new AmmoType("img/ammo/a-c.png", 30)])
 		)
 	),
 	new GunFamily(1,4, new Array(
@@ -175,17 +195,24 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "LeMat", 83, "img/lemat.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 20), new AmmoType("img/ammo/c-f.png", 25), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(2, true, "Dual LeMat", 166, "img/lemat_dual.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 20), new AmmoType("img/ammo/c-f.png", 25), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(3, false, "LeMat Carbine", 115, "img/lemat_carb.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 20), new AmmoType("img/ammo/c-f.png", 25), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(3, false, "LeMat Carbine Marksman", 127, "img/lemat_carb_mark.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 20), new AmmoType("img/ammo/c-f.png", 25), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 65)])
+			new Gun(1, false, "Lancaster", 100, "img/lancaster.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(2, true, "Dual Lancaster", 200, "img/lancaster_dual.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(1, false, "Lancaster Cleaver", 110, "img/lancaster_cle.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)]),
+			new Gun(2, true, "Dual Lancaster Cleaver", 220, "img/lancaster_cle_dual.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-h.png", 60), new AmmoType("img/ammo/m-p.png", 50)])
+		)
+	),
+	new GunFamily(1, 1, new Array(
+			new Gun(1, false, "LeMat", 83, "img/lemat.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 40), new AmmoType("img/ammo/c-f.png", 50), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(2, true, "Dual LeMat", 166, "img/lemat_dual.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 40), new AmmoType("img/ammo/c-f.png", 50), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(3, false, "LeMat Carbine", 115, "img/lemat_carb.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 40), new AmmoType("img/ammo/c-f.png", 50), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(3, false, "LeMat Carbine Marksman", 127, "img/lemat_carb_mark.jpg", true, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-i.png", 40), new AmmoType("img/ammo/c-f.png", 50), new AmmoType("img/ammo/s.png",0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-sl.png", 40)])
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Lebel 1886", 397, "img/lebel.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(4, false, "Lebel 1886 Aperture", 417, "img/lebel_aper.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(4, false, "Lebel 1886 Talon", 407, "img/lebel_talon.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(4, false, "Lebel 1886 Marksman", 437, "img/lebel_mark.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)])
+			new Gun(4, false, "Lebel 1886", 397, "img/lebel.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(4, false, "Lebel 1886 Aperture", 417, "img/lebel_aper.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(4, false, "Lebel 1886 Talon", 407, "img/lebel_talon.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(4, false, "Lebel 1886 Marksman", 437, "img/lebel_mark.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
@@ -194,9 +221,9 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Mako 1895", 360, "img/mako.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(4, false, "Mako 1895 Claw", 370, "img/mako_claw.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(4, false, "Mako 1895 Aperture", 378, "img/mako_aper.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)])
+			new Gun(4, false, "Mako 1895", 360, "img/mako.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(4, false, "Mako 1895 Claw", 370, "img/mako_claw.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(4, false, "Mako 1895 Aperture", 378, "img/mako_aper.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)])
 		)
 	),
 	new GunFamily(1, 4, new Array(
@@ -205,70 +232,70 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Martini-Henry", 122, "img/martini.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 50)]),
-			new Gun(4, false, "Martini-Henry Deadeye", 128, "img/martini_dead.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 50)]),
-			new Gun(4, false, "Martini-Henry Riposte", 132, "img/martini_rip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 50)]),
-			new Gun(4, false, "Martini-Henry Marksman", 134, "img/martini_mark.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 50)]),
-			new Gun(4, false, "Martini-Henry Ironside", 159, "img/martini_iron.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 70), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/l-e.png", 100)])
+			new Gun(4, false, "Martini-Henry", 122, "img/martini.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 0)]),
+			new Gun(4, false, "Martini-Henry Deadeye", 128, "img/martini_dead.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 0)]),
+			new Gun(4, false, "Martini-Henry Riposte", 132, "img/martini_rip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 0)]),
+			new Gun(4, false, "Martini-Henry Marksman", 134, "img/martini_mark.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 35), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-e.png", 0)]),
+			new Gun(4, false, "Martini-Henry Ironside", 159, "img/martini_iron.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-h.png", 70), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-f.png", 60), new AmmoType("img/ammo/l-e.png", 0)])
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Maynard Sniper", 139, "img/maynard.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(5, false, "Maynard Sniper Silencer", 159, "img/maynard_sil.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
-		)
-	),
-	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Mosin-Nagant", 620, "img/mosin.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(4, false, "Mosin-Nagant Bayonet", 630, "img/mosin_bay.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(4, false, "Mosin-Nagant Sniper", 713, "img/mosin_snip.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(5, false, "Mosin-Nagant Avtomat", 1250, "img/mosin_avto.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)])
+			new Gun(4, false, "Maynard Sniper", 139, "img/maynard.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(5, false, "Maynard Sniper Silencer", 159, "img/maynard_sil.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 30)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(2, false, "Mosin Obrez", 290, "img/mosin_obrez.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(2, false, "Mosin Obrez Mace", 300, "img/mosin_obrez_mace.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(2, false, "Mosin Obrez Extended", 350, "img/mosin_obrez_ex.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(3, false, "Mosin Obrez Match", 345, "img/mosin_obrez_mat.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)]),
-			new Gun(3, false, "Mosin Obrez Sharpeye", 362, "img/mosin_obrez_sha.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 150)])
+			new Gun(2, false, "Mosin Obrez", 290, "img/mosin_obrez.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(2, false, "Mosin Obrez Mace", 300, "img/mosin_obrez_mace.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(2, false, "Mosin Obrez Extended", 350, "img/mosin_obrez_ex.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(3, false, "Mosin Obrez Match", 345, "img/mosin_obrez_mat.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(3, false, "Mosin Obrez Sharpeye", 362, "img/mosin_obrez_sha.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)])
+		)
+	),
+	new GunFamily(1, 4, new Array(
+			new Gun(4, false, "Mosin-Nagant", 620, "img/mosin.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(4, false, "Mosin-Nagant Bayonet", 630, "img/mosin_bay.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(4, false, "Mosin-Nagant Sniper", 713, "img/mosin_snip.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)]),
+			new Gun(5, false, "Mosin-Nagant Avtomat", 850, "img/mosin_avto.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-s.png", 0)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Nagant M1895", 24, "img/nagant.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, true, "Dual Nagant M1895", 48, "img/nagant_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, false, "Nagant M1895 Precision", 29, "img/nagant_prec.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(1, false, "Nagant M1895 Silencer", 27, "img/nagant_sil.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, true, "Dual Nagant M1895 Silencer", 54, "img/nagant_sil_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, false, "Nagant M1895 Deadeye", 30, "img/nagant_prec_dead.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)])
+			new Gun(1, false, "Nagant M1895", 24, "img/nagant.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, true, "Dual Nagant M1895", 48, "img/nagant_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, false, "Nagant M1895 Precision", 29, "img/nagant_prec.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(1, false, "Nagant M1895 Silencer", 27, "img/nagant_sil.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, true, "Dual Nagant M1895 Silencer", 54, "img/nagant_sil_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, false, "Nagant M1895 Deadeye", 30, "img/nagant_prec_dead.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "New Army", 90, "img/new.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(2, true, "Dual New Army", 180, "img/new_dual.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(1, false, "New Army Swift", 108, "img/new_swif.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)]),
-			new Gun(2, true, "Dual New Army Swift", 216, "img/new_swif_dual.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 50), new AmmoType("img/ammo/c-f.png", 50)])
+			new Gun(1, false, "New Army", 90, "img/new.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(2, true, "Dual New Army", 180, "img/new_dual.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(1, false, "New Army Swift", 108, "img/new_swif.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)]),
+			new Gun(2, true, "Dual New Army Swift", 216, "img/new_swif_dual.jpg", false,  [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/c-d.png", 0), new AmmoType("img/ammo/c-f.png", 50)])
 		)
 	),
 	new GunFamily(1, 5, new Array(
-			new Gun(5, false, "Nitro Express", 1015, "img/nitro.jpg", false, [new AmmoType("img/ammo/n.png",0), new AmmoType("img/ammo/n-d.png", 225), new AmmoType("img/ammo/n-e.png", 200)]),
-			new Gun(5, false, "Nitro Express", 1015, "img/nitro.jpg", false, [new AmmoType("img/ammo/n.png",0), new AmmoType("img/ammo/n-d.png", 225), new AmmoType("img/ammo/n-e.png", 200)])
+			new Gun(5, false, "Nitro Express", 715, "img/nitro.jpg", false, [new AmmoType("img/ammo/n.png",0), new AmmoType("img/ammo/n-d.png", 0), new AmmoType("img/ammo/n-e.png", 0)]),
+			new Gun(5, false, "Nitro Express", 715, "img/nitro.jpg", false, [new AmmoType("img/ammo/n.png",0), new AmmoType("img/ammo/n-d.png", 0), new AmmoType("img/ammo/n-e.png", 0)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Officer", 96, "img/officer.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, true, "Dual Officer", 192, "img/officer_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(1, false, "Officer Brawler", 106, "img/officer_braw.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(2, true, "Dual Officer Brawler", 212, "img/officer_braw_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(3, false, "Officer Carbine", 183, "img/officer_carb.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)]),
-			new Gun(3, false, "Officer Carbine Deadeye", 192, "img/officer_carb_dead.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 50)])
+			new Gun(1, false, "Officer", 96, "img/officer.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, true, "Dual Officer", 192, "img/officer_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(1, false, "Officer Brawler", 106, "img/officer_braw.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(2, true, "Dual Officer Brawler", 212, "img/officer_braw_dual.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(3, false, "Officer Carbine", 183, "img/officer_carb.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)]),
+			new Gun(3, false, "Officer Carbine Deadeye", 192, "img/officer_carb_dead.jpg", false, [new AmmoType("img/ammo/c.png",0), new AmmoType("img/ammo/sub.png",5), new AmmoType("img/ammo/c-p.png", 50), new AmmoType("img/ammo/c-h.png", 60), new AmmoType("img/ammo/c-d.png", 0)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Pax", 80, "img/pax.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Pax", 160, "img/pax_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(1, false, "Pax Claw", 90, "img/pax_claw.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Pax Claw", 180, "img/pax_claw_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(1, false, "Pax Trueshot", 141, "img/pax_true.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Pax Trueshot", 282, "img/pax_true_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
+			new Gun(1, false, "Pax", 80, "img/pax.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Pax", 160, "img/pax_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(1, false, "Pax Claw", 90, "img/pax_claw.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Pax Claw", 180, "img/pax_claw_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(1, false, "Pax Trueshot", 141, "img/pax_true.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Pax Trueshot", 282, "img/pax_true_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
@@ -285,44 +312,49 @@ var gunFamilies = new Array(
 	),
 	new GunFamily(1, 2, new Array(
 			new Gun(4, false, "Rival 78", 150, "img/rival.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
-			new Gun(2, false, "Rival 78 Shorty", 125, "img/rival_sho.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
-			new Gun(4, false, "Rival 78 Trauma", 160, "img/rival_trau.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
-			new Gun(2, false, "Rival 78 Mace", 135, "img/rival_mace.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(2, false, "Rival 78 Shorty", 145, "img/rival_sho.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(4, false, "Rival 78 Trauma", 180, "img/rival_trau.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(2, false, "Rival 78 Mace", 155, "img/rival_mace.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-sl.png", 130)]),
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(4, false, "Romero 77", 66, "img/romero.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(2, false, "Romero 77 Shorty", 46, "img/romero_sho.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(4, false, "Romero 77 Talon", 76, "img/romero_talon.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(2, false, "Romero 77 Hatchet", 56, "img/romero_hatc.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)]),
+			new Gun(4, false, "Romero 77", 66, "img/romero.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(2, false, "Romero 77 Shorty", 46, "img/romero_sho.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(4, false, "Romero 77 Talon", 76, "img/romero_talon.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 40)]),
+			new Gun(2, false, "Romero 77 Hatchet", 56, "img/romero_hatc.jpg", true, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 40)]),
 			new Gun(4, false, "Romero 77 Alamo", 98, "img/romero_al.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 10), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(1, false, "Scottfield", 77, "img/scottfield.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Scottfield", 154, "img/scottfield_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(1, false, "Scottfield Brawler", 87, "img/scottfield_brawl.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Scottfield Brawler", 174, "img/scottfield_brawl_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(1, false, "Scottfield Spitfire", 108, "img/scottfield_spit.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Scottfield Spitfire", 216, "img/scottfield_spit_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, false, "Scottfield Precision", 85, "img/scottfield_prec.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(1, false, "Scottfield Swift", 95, "img/scottfield_swif.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(2, true, "Dual Scottfield Swift", 190, "img/scottfield_swif_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
+			new Gun(1, false, "Scottfield", 77, "img/scottfield.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Scottfield", 154, "img/scottfield_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(1, false, "Scottfield Brawler", 87, "img/scottfield_brawl.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Scottfield Brawler", 174, "img/scottfield_brawl_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(1, false, "Scottfield Spitfire", 108, "img/scottfield_spit.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Scottfield Spitfire", 216, "img/scottfield_spit_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, false, "Scottfield Precision", 85, "img/scottfield_prec.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(1, false, "Scottfield Swift", 95, "img/scottfield_swif.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(2, true, "Dual Scottfield Swift", 190, "img/scottfield_swif_dual.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)])
+		)
+	),
+		new GunFamily(1, 4, new Array(
+			new Gun(4, false, "Shredder", 0, "img/shredder.jpg", false, [new AmmoType("img/ammo/saw.png",0)]),
+			new Gun(4, false, "Shredder", 0, "img/shredder.jpg", false, [new AmmoType("img/ammo/saw.png",0)])
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Slate", 333, "img/slate.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
-			new Gun(4, false, "Slate Riposte", 343, "img/slate_rip.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
+			new Gun(4, false, "Slate", 313, "img/slate.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(4, false, "Slate Riposte", 323, "img/slate_rip.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
 		)
 	),
 	new GunFamily(1, 1, new Array(
-			new Gun(4, false, "Sparks", 130, "img/sparks.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(1, false, "Sparks Pistol", 155, "img/sparks_pis.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(2, true, "Dual Sparks Pistol", 310, "img/sparks_pis_dual.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(4, false, "Sparks Silencer", 149, "img/sparks_sil.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(4, false, "Sparks Sniper", 150, "img/sparks_snip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(1, false, "Sparks Pistol Silencer", 178, "img/sparks_pis_sil.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
-			new Gun(2, true, "Dual Sparks Pistol Silencer", 356, "img/sparks_pis_sil_dual.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",20), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)])
+			new Gun(4, false, "Sparks", 130, "img/sparks.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(1, false, "Sparks Pistol", 155, "img/sparks_pis.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(2, true, "Dual Sparks Pistol", 310, "img/sparks_pis_dual.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(4, false, "Sparks Silencer", 149, "img/sparks_sil.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(4, false, "Sparks Sniper", 150, "img/sparks_snip.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(1, false, "Sparks Pistol Silencer", 178, "img/sparks_pis_sil.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)]),
+			new Gun(2, true, "Dual Sparks Pistol Silencer", 356, "img/sparks_pis_sil_dual.jpg", true, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/l-i.png", 35), new AmmoType("img/ammo/l-f.png", 30), new AmmoType("img/ammo/l-p.png", 30)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
@@ -332,24 +364,24 @@ var gunFamilies = new Array(
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(4, false, "Springfield 1866", 38, "img/springfield.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)]),
-			new Gun(4, false, "Springfield 1866 Marksman", 42, "img/springfield_mark.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)]),
-			new Gun(2, false, "Springfield 1866 Shorty", 33, "img/springfield_sho.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)]),
-			new Gun(2, false, "Springfield 1866 Striker", 43, "img/springfield_striker.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)]),
-			new Gun(2, false, "Springfield 1866 Bullseye", 35, "img/springfield_dead.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)]),
-			new Gun(4, false, "Springfield 1866 Bayonet", 48, "img/springfield_bay.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 25), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 45), new AmmoType("img/ammo/m-h.png", 30)])
+			new Gun(4, false, "Springfield 1866", 38, "img/springfield.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(4, false, "Springfield 1866 Marksman", 42, "img/springfield_mark.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(2, false, "Springfield 1866 Shorty", 33, "img/springfield_sho.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(2, false, "Springfield 1866 Striker", 43, "img/springfield_striker.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(2, false, "Springfield 1866 Bullseye", 35, "img/springfield_dead.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)]),
+			new Gun(4, false, "Springfield 1866 Bayonet", 48, "img/springfield_bay.jpg", true, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-p.png", 25), new AmmoType("img/ammo/m-e.png", 0), new AmmoType("img/ammo/m-h.png", 30)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(4, false, "Terminus", 238, "img/terminus.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
-			new Gun(2, false, "Terminus Shorty", 218, "img/terminus_sho.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
+			new Gun(4, false, "Terminus", 168, "img/terminus.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)]),
+			new Gun(2, false, "Terminus Shorty", 148, "img/terminus_sho.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-d.png", 20), new AmmoType("img/ammo/s-f.png", 40), new AmmoType("img/ammo/s-p.png", 10), new AmmoType("img/ammo/s-sl.png", 130)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
-			new Gun(2, false, "Uppercut", 310, "img/uppercut.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(4, true, "Dual Uppercut", 620, "img/uppercut_dual.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(3, false, "Uppercut Precision", 321, "img/uppercut_prec.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)]),
-			new Gun(3, false, "Uppercut Deadeye", 337, "img/uppercut_dead.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 100), new AmmoType("img/ammo/l-f.png", 60)])
+			new Gun(2, false, "Uppercut", 310, "img/uppercut.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(4, true, "Dual Uppercut", 620, "img/uppercut_dual.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(3, false, "Uppercut Precision", 321, "img/uppercut_prec.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)]),
+			new Gun(3, false, "Uppercut Deadeye", 337, "img/uppercut_dead.jpg", false, [new AmmoType("img/ammo/l.png",0), new AmmoType("img/ammo/l-i.png", 70), new AmmoType("img/ammo/l-e.png", 0), new AmmoType("img/ammo/l-f.png", 60)])
 		)
 	),
 	new GunFamily(1, 2, new Array(
@@ -360,31 +392,16 @@ var gunFamilies = new Array(
 	),
 	new GunFamily(1, 3, new Array(
 			new Gun(3, false, "Vetterli 71", 105, "img/vetterli.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(3, false, "Vetterli 71 Deadeye", 155, "img/vetterli_dead.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(3, false, "Vetterli 71 Marksman", 190, "img/vetterli_mark.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(3, false, "Vetterli 71 Bayonet", 130, "img/vetterli_bay.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(3, false, "Vetterli 71 Deadeye", 110, "img/vetterli_dead.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(3, false, "Vetterli 71 Marksman", 116, "img/vetterli_mark.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(3, false, "Vetterli 71 Bayonet", 115, "img/vetterli_bay.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
 			new Gun(3, false, "Vetterli 71 Silencer", 120, "img/vetterli_sil.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(4, false, "Vetterli 71 Cyclone", 535, "img/vetterli_cyc.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
+			new Gun(4, false, "Vetterli 71 Cyclone", 280, "img/vetterli_cyc.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-i.png", 40), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
 		)
 	),
 	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Homestead 78", 0, "img/homestead.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)]),
-			new Gun(4, false, "Homestead 78", 0, "img/homestead.jpg", false, [new AmmoType("img/ammo/s.png", 0), new AmmoType("img/ammo/s-s.png", 5), new AmmoType("img/ammo/s-d.png", 10), new AmmoType("img/ammo/s-p.png", 5), new AmmoType("img/ammo/s-sl.png", 65)])
-		)
-	),
-	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Wildland", 0, "img/wildland.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)]),
-			new Gun(4, false, "Wildland", 0, "img/wildland.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 50), new AmmoType("img/ammo/m-h.png", 60)])
-		)
-	),
-	new GunFamily(1, 4, new Array(
-			new Gun(4, false, "Shredder", 0, "img/shredder.jpg", false, [new AmmoType("img/ammo/saw.png",0)]),
-			new Gun(4, false, "Shredder", 0, "img/shredder.jpg", false, [new AmmoType("img/ammo/saw.png",0)])
-		)
-	),
-	new GunFamily(1, 2, new Array(
-			new Gun(2, false, "Flame Rifle", 0, "img/flamerifle.jpg", false, [new AmmoType("img/ammo/f.png",0)]),
-			new Gun(2, false, "Flame Rifle", 0, "img/flamerifle.jpg", false, [new AmmoType("img/ammo/f.png",0)])
+			new Gun(4, false, "Wildland", 0, "img/wildland.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)]),
+			new Gun(4, false, "Wildland", 0, "img/wildland.jpg", false, [new AmmoType("img/ammo/m.png",0), new AmmoType("img/ammo/sub.png",10), new AmmoType("img/ammo/m-p.png", 50), new AmmoType("img/ammo/m-f.png", 50), new AmmoType("img/ammo/m-d.png", 0), new AmmoType("img/ammo/m-h.png", 60)])
 		)
 	)
 );
@@ -400,35 +417,36 @@ var toolList = new Array(
 	new Tool(1, "Spyglass","none", 8, "img/spyglass.jpg"),
 	new Tool(1, "Quad Derringer", "none", 30, "img/derringer.jpg"),
 	new Tool(2, "Throwing Knives","none", 30, "img/throwing_knife.jpg"),
-	new Tool(5, "Heavy Knife","melee", 20,"img/knife_heavy.jpg"),
-	new Tool(8, "Throwing Axe","none", 50, "img/throwing_axe.jpg"),
-	new Tool(17, "Derringer Pennyshot","none", 63, "img/derringer_pen.jpg"),
+	new Tool(5, "Heavy Knife","melee", 30,"img/knife_heavy.jpg"),
+	new Tool(8, "Throwing Axe","none", 80, "img/throwing_axe.jpg"),
+	new Tool(17, "Derringer Pennyshot","none", 100, "img/derringer_pen.jpg"),
+	new Tool(17, "Long Derringer","none", 100, "img/derringer_long.jpg"),
 	new Tool(23, "Flare Pistol","none", 36, "img/flare.jpg"),
 	new Tool(25, "Knuckle Knife","melee", 50, "img/knife_knuckle.jpg"),
 	new Tool(29, "Concertina Trip Mines","none", 90, "img/trip_con.jpg"),
 	new Tool(29, "Poison Trip Mine","none", 30, "img/trip_poison.jpg"),
-	new Tool(33, "Throwing Spear","none", 80, "img/throwing_spear.jpg"),
-	new Tool(35, "Bear Traps","none", 70, "img/bear.jpg"),
+	new Tool(33, "Throwing Spear","none", 145, "img/throwing_spear.jpg"),
+	new Tool(35, "Bear Traps","none", 35, "img/bear.jpg"),
 	new Tool(35, "Alert Trip Mine","none", 30, "img/trip_alert.jpg"),
 	new Tool(52, "Blank Fire Decoys","none", 45, "img/decoys_blank.jpg"),
-	new Tool(52, "Decoy Fuses","none", 30, "img/decoy_fuses.jpg")
+	new Tool(52, "Decoy Fuses","none", 15, "img/decoy_fuses.jpg")
 );
 
 var consumableList = new Array(
 	new Consumable(46, "Dark Dynamite Satchel", "placeable", 100, "img/dynamite_dark.jpg"),
 	new Consumable(1, "Ammo Box","placeable", 65, "img/ammo_box.jpg"),
 	new Consumable(1, "Fire Bomb", "throw", 30, "img/firebomb.jpg"),
-	new Consumable(1, "Medical Pack","placeable", 35, "img/medicalpack.jpg"),
+	new Consumable(1, "Medical Pack","placeable", 15, "img/medicalpack.jpg"),
 	new Consumable(1, "Dynamite Stick", "throw", 18, "img/dynamite.jpg"),
 	new Consumable(1, "Sticky Bomb", "throw", 64, "img/stickybomb.jpg"),
 	new Consumable(1, "Weak Vitality Shot", "shot", 20, "img/shot_vit_weak.jpg"),
 	new Consumable(1, "Weak Stamina Shot", "shot", 60, "img/shot_sta_weak.jpg"),
-	new Consumable(1, "Weak Regeneration Shot", "shot", 65, "img/shot_reg_weak.jpg"),
+	new Consumable(1, "Weak Regeneration Shot", "shot", 40, "img/shot_reg_weak.jpg"),
 	new Consumable(1, "Weak Antidote Shot", "shot", 30, "img/shot_ant_weak.jpg"),
 	new Consumable(1, "Recovery Shot", "shot", 140, "img/shot_rec.jpg"),
 	new Consumable(7, "Vitality Shot", "shot", 85, "img/shot_vit.jpg"),
 	new Consumable(10, "Stamina Shot", "shot", 100, "img/shot_sta.jpg"),
-	new Consumable(13, "Regeneration Shot", "shot", 110, "img/shot_reg.jpg"),
+	new Consumable(13, "Regeneration Shot", "shot", 105, "img/shot_reg.jpg"),
 	new Consumable(15, "Dynamite Bundle", "throw", 75, "img/dynamite_bun.jpg"),
 	new Consumable(19, "Waxed Dynamite Stick", "throw", 24, "img/dynamite_wax.jpg"),
 	new Consumable(21, "Antidote Shot", "shot", 55, "img/shot_ant.jpg"),
@@ -443,7 +461,7 @@ var consumableList = new Array(
 	new Consumable(46, "Fire Beetle", "throw", 57, "img/beetle_fire.jpg"),
 	new Consumable(48, "Hive Bomb", "throw", 40, "img/hivebomb.jpg"),
 	new Consumable(50, "Flash Bomb", "throw", 25, "img/flashbomb.jpg"),
-	new Consumable(55, "Tool Box", "placeable", 70, "img/toolbox.jpg"),
+	new Consumable(55, "Tool Box", "placeable", 25, "img/toolbox.jpg"),
 	new Consumable(58, "Big Dynamite Bundle", "throw", 110, "img/dynamite_bun_big.jpg"),
 	new Consumable (1, "Tarrot Card", "tarrot", 0, "img/tarrot.jpg")
 );
